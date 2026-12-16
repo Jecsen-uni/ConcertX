@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="paper">#FAF8F4</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="ink">#201B25</color>
+    <color name="muted">#5F5864</color>
+    <color name="line">#D9D2DB</color>
+    <color name="violet">#5630A1</color>
+    <color name="lavender">#EDE3FF</color>
+    <color name="acid">#DDF888</color>
+    <color name="error">#9D263E</color>
+</resources>
